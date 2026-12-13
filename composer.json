@@ -21,6 +21,9 @@
 		"getkirby/composer-installer": "^1.1"
 	},
 	"extra": {
-		"installer-name": "paperback-export"
+		"installer-name": "paperback-export",
+		"kirby": {
+			"compatible": "^3.0 || ^4.0 || ^5.0"
+		}
 	}
 }
