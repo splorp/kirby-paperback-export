@@ -159,6 +159,9 @@ return [
 
 ## Release Notes
 
+### 2.0.8
++ Added a version compatibility declaration to `composer.json`
+
 ### 2.0.7
 + Changed `version` field to avoid conflict with Kirby 5 reserved field names
 
